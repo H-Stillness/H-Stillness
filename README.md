@@ -1,4 +1,4 @@
-# 👋 Hi, I'm 钟亚杰 (Zhong Yajie)
+# 👋 Hi, I'm H. Stillness
 
 > AI 应用开发工程师 · LLM / Agent / RAG · 工业 × AI 交叉方向
 
@@ -14,7 +14,7 @@
 
 ## 关于我
 
-- 硕士 · 农业工程与信息技术（计算机相关），湖南农业大学
+- 本名钟亚杰（Zhong Yajie）；硕士 · 农业工程与信息技术（计算机相关），湖南农业大学
 - 1 年 AI 应用开发经验，做过 AIGC 多模态平台和三个独立负责的 Agent 项目
 - 熟悉 LangGraph / Function Calling / RAG / 长上下文优化 / FastAPI / WebSocket / Celery / Redis
 - 正在把 AI 能力带进工业自动化场景，做能真正上线的工具，而不是 Demo
