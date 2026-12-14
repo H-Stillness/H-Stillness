@@ -23,9 +23,9 @@
 
 | 项目 | 说明 | 亮点 |
 |---|---|---|
-| [AI 工程师个人简历与博客](https://github.com/zyjjack/ai-engineer-portfolio) | 零构建极客风单页站，简历 + 18 篇博客索引 | 原生 HTML/CSS/JS、无障碍、320px 适配、EdgeOne 部署 |
-| [Bug-Agent](https://github.com/zyjjack/Bug-Agent) | 多 Agent 协作的日志分析与自动修复流水线 | 日志解析 → 根因定位 → 修复 → 测试 → PR |
-| [OfferPilot](https://github.com/zyjjack/OfferPilot) | 面向学生与求职者的智能求职助手 Chrome 插件 | 解决岗位匹配与投递效率问题 |
+| [AI 工程师个人简历与博客](https://github.com/H-Stillness/ai-engineer-portfolio) | 零构建极客风单页站，简历 + 18 篇博客索引 | 原生 HTML/CSS/JS、无障碍、320px 适配、EdgeOne 部署 |
+| [Bug-Agent](https://github.com/H-Stillness/Bug-Agent) | 多 Agent 协作的日志分析与自动修复流水线 | 日志解析 → 根因定位 → 修复 → 测试 → PR |
+| [OfferPilot](https://github.com/H-Stillness/OfferPilot) | 面向学生与求职者的智能求职助手 Chrome 插件 | 解决岗位匹配与投递效率问题 |
 
 ## 🛠 技术栈
 
@@ -44,4 +44,4 @@ CSDN：**[blog.csdn.net/Ernestjackson](https://blog.csdn.net/Ernestjackson)** �
 
 ### English
 
-I'm an AI application engineer working on LLM agents, RAG, and industrial automation (PLC + AI). I build things that ship, not just demos. Check out my [portfolio](https://github.com/zyjjack/ai-engineer-portfolio) and [blog](https://blog.csdn.net/Ernestjackson).
+I'm an AI application engineer working on LLM agents, RAG, and industrial automation (PLC + AI). I build things that ship, not just demos. Check out my [portfolio](https://github.com/H-Stillness/ai-engineer-portfolio) and [blog](https://blog.csdn.net/Ernestjackson).
